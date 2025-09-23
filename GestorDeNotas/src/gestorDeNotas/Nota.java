@@ -2,4 +2,13 @@ package gestorDeNotas;
 
 public class Nota {
 
+	private String texto;
+	
+	public Nota (String texto) {
+		this.texto = texto;
+	}
+	
+	public void mostrar() {
+		System.out.println("Nota: " + texto);
+	}
 }
